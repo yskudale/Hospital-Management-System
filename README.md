@@ -142,6 +142,18 @@ cd chu-management
   java -jar target/chu-management-0.0.1-SNAPSHOT.jar
   ```
 
+#### 5.1 Run without MySQL (embedded H2)
+If you do not have MySQL installed, you can run the app with an embedded H2 database instead:
+- Start the app with the H2 profile:
+  ```bash
+  ./mvnw spring-boot:run -Dspring-boot.run.profiles=h2
+  ```
+- Open the application at: `http://localhost:8080`
+- Optional H2 console: `http://localhost:8080/h2-console`
+  - JDBC URL: `jdbc:h2:mem:chu`
+  - User: `sa`
+  - Password: (leave blank)
+
 #### 6. Access the Application
 - Open a web browser and navigate to: `http://localhost:8080`
 - Default login credentials (if applicable):
